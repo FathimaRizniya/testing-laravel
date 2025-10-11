@@ -1,15 +1,15 @@
 <?php
 
-use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Migrations\Migration;   
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-return new class extends Migration
+return new class extends Migration    // laravel migration class (2methods up-create ,down-drop)
 {
     /**
      * Run the migrations.
      */
-    public function up(): void
+    public function up(): void  // create table 
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
@@ -21,7 +21,7 @@ return new class extends Migration
             $table->timestamps();
         });
 
-        Schema::create('password_reset_tokens', function (Blueprint $table) {
+        Schema::create('password_reset_tokens', function (Blueprint $table) {  // forgot password
             $table->string('email')->primary();
             $table->string('token');
             $table->timestamp('created_at')->nullable();

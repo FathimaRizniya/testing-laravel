@@ -1,0 +1,95 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1b6605, #a8bb01);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.container {
+    background-color: #000000;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: white;
+    width: 350px;
+    text-align: center;
+}
+
+.container p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+.container h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+
+.container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: left;
+}
+.container a  {
+    color: #4404f7;
+    text-decoration: none;
+}
+
+
+.container input[type="text"],
+.container input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.container input[type="text"]:focus,
+.container input[type="password"]:focus {
+    border-color: #6b73ff;
+    box-shadow: 0 0 5px rgba(107, 115, 255, 0.5);
+}
+
+.container button {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 10px;
+    background-color: #029622;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container button:hover {
+    background-color: #4a57d1;
+}
+
+.logout-btn {
+    background-color: #ff4b4b;
+    margin-top: 10px;
+}
+
+.logout-btn:hover {
+    background-color: #d13939;
+}
+
+.alert {
+    color: #ff0000;
+    margin-bottom: 15px;
+    font-weight: bold;
+}

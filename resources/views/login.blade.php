@@ -2,14 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login</title>
+    <title>User Login</title>
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
 
 <div class="container">
-    <h2>Login</h2>
+    <h2>User Login</h2>
 
+    {{-- Show error or success messages --}}
     @if (session('error'))
         <div class="alert alert-error">{{ session('error') }}</div>
     @endif
@@ -18,6 +19,7 @@
         <div class="alert alert-success">{{ session('success') }}</div>
     @endif
 
+    {{-- User Login Form --}}
     <form method="POST" action="/login">
         @csrf
         <label>Email</label>
@@ -29,7 +31,15 @@
         <button type="submit">Login</button>
     </form>
 
-    <p>Don’t have an account? <a href="/register">Register here</a></p>
+    <p>Don’t have an account? <a href="account">create a account</a></p>
+
+    <hr>
+
+  
+    <div class="admin" style="text-align: center; margin-top: 15px;">
+        <p><strong>Are you an Admin?</strong></p>
+        <a href="/admin/login">Login as Admin</a>
+    </div>
 </div>
 
 </body>

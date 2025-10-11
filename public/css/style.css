@@ -1,0 +1,155 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('/b1.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.container {
+    width: 380px;
+    background: linear-gradient(135deg, #000000, #000000);;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(253, 253, 253, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+
+form label {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #969595;
+    border-radius: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #0083ee;
+    box-shadow: 0 0 5px #010330;
+}
+
+button {
+    width: 100%;
+    background: #128802;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #22017c;
+}
+
+
+p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: white;
+}
+
+p a {
+    color: #6b73ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.alert-success {
+    background: #d1f7d1;
+    color: #024d02;
+}
+
+.alert-error {
+    background: #ffd1d1;
+    color: #a10000;
+}
+
+.dashboard {
+    text-align: center;
+    background: #013a0c;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+}
+
+.dashboard h2 {
+    color: #ffffff;
+}
+
+.dashboard p{
+    color: white;
+}
+
+.logout-btn {
+    background: #102abd;
+    margin-top: 20px;
+}
+
+.logout-btn:hover {
+    background: #f35252;
+}
+
+.admin{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.admin a{
+    
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3333ff;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        
+}
+.admin a:hover {
+    background-color: #ababe6;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
