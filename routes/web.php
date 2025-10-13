@@ -6,6 +6,7 @@ use App\Http\Controllers\CourseController;
 use App\Http\Controllers\AdminController;
 
 
+
 // localhost:8000 show login page 
 Route::get('/', function () {
     return redirect('/login');
@@ -44,3 +45,8 @@ Route::get('/admin/student/add', [AdminController::class, 'showAddStudentForm'])
 
 // Handle Add Student Form Submission
 Route::post('/admin/student/add', [AdminController::class, 'storeStudent'])->name('admin.storeStudent');
+
+Route::get('/students/{id}/edit', [AdminController::class, 'edit'])->name('students.edit');
+Route::post('/students/{id}/update', [AdminController::class, 'update'])->name('students.update');
+Route::get('/students/{id}/delete', [AdminController::class, 'delete'])->name('students.delete');
+

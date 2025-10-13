@@ -44,8 +44,9 @@
   @endif
 
   <td>
-    <a href="#">Edit</a> | <a href="#">Delete</a>
-  </td>
+  <a href="{{ route('students.edit', $student->id) }}">Edit</a> | 
+  <a href="{{ route('students.delete', $student->id) }}" onclick="return confirm('Are you sure you want to delete this student?')">Delete</a>
+</td>
 </tr>
 @endforeach
 

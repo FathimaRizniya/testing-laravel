@@ -91,5 +91,57 @@ public function storeStudent(Request $request)
     return redirect('/admin/dashboard')->with('success', 'Student added successfully!');
 }
 
+// Show Edit Form
+public function edit($id)
+{
+    $student = User::with('courses')->findOrFail($id);
+    return view('editStudent', compact('student'));
+}
 
+// Update Student Details
+public function update(Request $request, $id)
+{
+    $student = User::findOrFail($id);
+
+    $request->validate([
+        'name' => 'required|string|max:255',
+        'email' => 'required|email|unique:users,email,' . $student->id,
+        'course_name' => 'nullable|string|max:255',
+        'department' => 'nullable|string|max:255',
+        'duration' => 'nullable|string|max:100',
+        'phone_number' => 'nullable|string|max:20',
+        'address' => 'nullable|string|max:255',
+    ]);
+
+    // Update student info
+    $student->update([
+        'name' => $request->name,
+        'email' => $request->email,
+    ]);
+
+    // Update course info (if exists)
+    $course = $student->courses->first();
+    if ($course) {
+        $course->update([
+            'course_name'  => $request->course_name,
+            'department'   => $request->department,
+            'duration'     => $request->duration,
+            'phone_number' => $request->phone_number,
+            'address'      => $request->address,
+        ]);
+    }
+
+
+    return redirect('/admin/dashboard')->with('success', 'Student updated successfully!');
+}
+
+// Delete Student
+public function delete($id)
+{
+    $student = User::findOrFail($id);
+    $student->courses()->delete(); // Delete related courses
+    $student->delete();
+
+    return redirect('/admin/dashboard')->with('success', 'Student deleted successfully!');
+}
 }

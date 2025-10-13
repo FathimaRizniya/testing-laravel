@@ -6,6 +6,10 @@ use Illuminate\Http\Request;
 use App\Models\Course;
 use Illuminate\Support\Facades\Auth;
 
+
+
+
+
 class CourseController extends Controller
 {
     // Show course registration form
@@ -36,4 +40,6 @@ class CourseController extends Controller
 
         return redirect('/dashboard')->with('success', 'Course registered successfully!');
     }
+
+    
 }
